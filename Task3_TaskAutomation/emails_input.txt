@@ -1,0 +1,4 @@
+Hello, this is a sample file.
+You can contact us at support@example.com or info@codealpha.com.
+Also reach out to hr.team123@gmail.com for job-related queries.
+Thank you!
